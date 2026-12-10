@@ -1,0 +1,9 @@
+*.csv.gz
+*.zip
+*.log
+*.labeled
+*.pcap
+*.pcapng
+__pycache__/
+.venv/
+replay_outputs/
