@@ -8,6 +8,8 @@ authors:
     affiliation: Hellenic Open University
     orcid: "https://orcid.org/0009-0005-5232-1425"
 version: "1.0.0"
+date-released: "2026-12-10"
+doi: "10.5281/zenodo.25069085"
 license: MIT
 repository-code: "https://github.com/dgaliatsatos2010/CyberReliability"
 url: "https://github.com/dgaliatsatos2010/CyberReliability"
