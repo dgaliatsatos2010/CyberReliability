@@ -1,0 +1,11 @@
+{
+  "source_hashes_verified": 5,
+  "frozen_evaluator_hash_verified": true,
+  "exact_replay": {
+    "metrics.csv": true,
+    "macro.csv": true,
+    "audit.json": true
+  },
+  "primary_contrast": 0.05255241943708966,
+  "raw_target_file_hashes_are_local_not_remote_reference": true
+}

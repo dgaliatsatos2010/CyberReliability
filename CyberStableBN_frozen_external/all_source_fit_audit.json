@@ -1,0 +1,12 @@
+{
+  "train": 536793,
+  "calibration": 153207,
+  "group_overlap": 0,
+  "thresholds": {
+    "NB_confidence": 0.2800338584799811,
+    "NB_support": 0.0,
+    "NB_conflict_adjusted": 0.0,
+    "NB_random": 0.12205033484205008,
+    "balanced_logistic": 0.03917315092275908
+  }
+}

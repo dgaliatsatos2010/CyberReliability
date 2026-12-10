@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "status": "partial independent computational replay; not SciMLRigorBench certification",
+  "original_frozen_artifacts": {
+    "evaluate.py": true,
+    "freeze.json": true,
+    "PROTOCOL.md": true
+  },
+  "frozen_source_hashes": {
+    "pilot.csv.gz": true,
+    "previous_cse_additional.csv.gz": true,
+    "CSE_new.csv.gz": true,
+    "ToN_new.csv.gz": true,
+    "UNSW_new.csv.gz": true
+  },
+  "external_archive_manifest_checks": 10,
+  "uploaded_log_checks": {
+    "CTU-Honeypot-Capture-4-1": true,
+    "CTU-Honeypot-Capture-5-1": true,
+    "CTU-IoT-Malware-Capture-8-1": true,
+    "CTU-IoT-Malware-Capture-20-1": true,
+    "CTU-IoT-Malware-Capture-34-1": true,
+    "CTU-IoT-Malware-Capture-42-1": true
+  },
+  "byte_identical_external_csvs": {
+    "metrics.csv": true,
+    "macro.csv": true
+  },
+  "threshold_delta": 2.2093438190040615e-14,
+  "descriptive_replay": [
+    {
+      "stage": "CyberStableBN_ambiguity_decomposition",
+      "file": "decomposition.csv",
+      "byte_identical": true
+    },
+    {
+      "stage": "CyberStableBN_ambiguity_decomposition",
+      "file": "source_majority_transfer.csv",
+      "byte_identical": true
+    },
+    {
+      "stage": "CyberStableBN_prior_sensitivity",
+      "file": "prior_sweep.csv",
+      "byte_identical": true
+    },
+    {
+      "stage": "CyberStableBN_prior_sensitivity",
+      "file": "pairwise_ambiguity.csv",
+      "byte_identical": true
+    },
+    {
+      "stage": "CyberStableBN_prior_sensitivity",
+      "file": "directed_transfer.csv",
+      "byte_identical": true
+    },
+    {
+      "stage": "CyberReliability_concentration_and_manuscript_plan",
+      "file": "concentration.csv",
+      "byte_identical": true
+    }
+  ],
+  "manuscript": {
+    "references": 52,
+    "in_text_reference_numbers": 52,
+    "tables": 9,
+    "figures": 4,
+    "display_equations": 17
+  },
+  "official_packages": "Unavailable; pip download failed. R01\u2013R10 audit not executed."
+}

@@ -1,0 +1,10 @@
+domain,seed,identical_parents,edge_count_stable,max_probability_difference
+CSE,17,True,4,0.0
+CSE,43,True,4,0.0
+CSE,91,True,4,0.0
+UNSW,17,True,3,0.0
+UNSW,43,True,3,0.0
+UNSW,91,True,3,0.0
+ToN,17,True,3,0.0
+ToN,43,True,3,0.0
+ToN,91,True,4,0.0

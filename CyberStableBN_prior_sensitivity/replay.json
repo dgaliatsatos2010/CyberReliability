@@ -1,0 +1,6 @@
+{
+  "prior_sweep.csv": true,
+  "pairwise_ambiguity.csv": true,
+  "directed_transfer.csv": true,
+  "input_manifest.json": true
+}

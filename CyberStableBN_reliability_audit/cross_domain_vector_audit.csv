@@ -1,0 +1,3 @@
+domains,vectors,rows,ambiguous,min_errors
+False,98339,511440,630,1316
+True,315,178560,172,15044

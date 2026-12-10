@@ -1,0 +1,5 @@
+domain,rows,vectors,ambiguous_vectors,minimum_errors
+BoT,30000,5745,7,19
+CSE,300000,51715,548,1427
+ToN,180000,27139,164,7262
+UNSW,180000,14404,39,73
