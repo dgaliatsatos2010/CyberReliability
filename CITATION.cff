@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this software release."
+title: "CyberReliability: A Bayesian Reliability Framework for Cross-Network Intrusion Detection"
+type: software
+authors:
+  - family-names: Galiatsatos
+    given-names: Dimitrios
+    affiliation: Hellenic Open University
+    orcid: "https://orcid.org/0009-0005-5232-1425"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/dgaliatsatos2010/CyberReliability"
+url: "https://github.com/dgaliatsatos2010/CyberReliability"
+abstract: "Research software and aggregate evaluation artifacts for domain conflict, feature-space ambiguity, selective classification and reproducibility under cross-network distribution shift. The study uses 690,000 sampled NetFlow records and a separate reduced-feature stress test of 43,009 IoT-23 records. The external test does not validate the full 13-feature detector. Exact source samples and raw logs are excluded; their original terms apply. MIT applies to the original software code only. No claim of algorithmic superiority or official SciMLRigorBench certification is made."
+keywords:
+  - intrusion detection
+  - Bayesian networks
+  - domain shift
+  - selective classification
+  - reproducibility
