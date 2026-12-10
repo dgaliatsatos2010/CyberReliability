@@ -1,9 +1,9 @@
-# Publication gates — private candidate
+# Publication gates — public repository, release preparation
 
-The contents are a code-and-aggregate-results release candidate, not an actual public release. The five exact sampled source files and six original connection logs are excluded. The code-only package is not sufficient for an unaffiliated reader to reproduce all results exactly without access to the matching samples. Obtain the author's decision and any necessary data permissions; provide a documented, lawful mechanism for access to the exact samples (or explain the restriction). Original source links and required SHA-256 values are in the frozen protocol and README.
+The code and aggregate results are in a public GitHub repository; the versioned release and Zenodo archive have not yet been published. The five exact sampled source files and six original connection logs are excluded. The code-only package is not sufficient for an unaffiliated reader to reproduce all results exactly without access to the matching samples. Obtain the author's decision and any necessary data permissions; provide a documented, lawful mechanism for access to the exact samples (or explain the restriction). Original source links and required SHA-256 values are in the frozen protocol and README.
 
-GitHub: create CyberReliability under the author's account after approval. No repository with the proposed name was accessible when queried on 9 December 2026. A repository URL must not be presented as an existing repository until verified. Choose MIT for original code only if the author confirms rights and license. No LICENSE file is included pending approval. Use tag v1.0.0 only after the release is finalized.
-Zenodo: archive the final approved software release and use the actual version DOI in the manuscript. Do not archive third-party data or private files without permissions. No DOI has been minted.
+GitHub: https://github.com/dgaliatsatos2010/CyberReliability exists. The author confirmed rights and MIT licensing for original code on 2026-12-10. LICENSE, CITATION.cff and .zenodo.json accompany the prepared version 1.0.0. The license does not relicense third-party data or materials. Use tag v1.0.0 after the release is finalized.
+Zenodo: enable integration before publishing the versioned GitHub release, then archive the final approved software release and use the actual version DOI in the manuscript. Do not archive third-party data or private files without permissions. No DOI has been minted.
 Review all aggregate CSVs for privacy and dataset terms before publication.
 
 ## Verification
