@@ -1,9 +1,9 @@
-# Publication gates — public repository, release preparation
+# Publication gates — published GitHub release
 
-The code and aggregate results are in a public GitHub repository; the versioned release and Zenodo archive have not yet been published. The five exact sampled source files and six original connection logs are excluded. The code-only package is not sufficient for an unaffiliated reader to reproduce all results exactly without access to the matching samples. Obtain the author's decision and any necessary data permissions; provide a documented, lawful mechanism for access to the exact samples (or explain the restriction). Original source links and required SHA-256 values are in the frozen protocol and README.
+The code and aggregate results are in a public GitHub repository with published tag v1.0.0. The Zenodo integration displays DOI 10.5281/zenodo.25069085; the public record and version-specific DOI have not yet been independently verified. The five exact sampled source files and six original connection logs are excluded. The code-only package is not sufficient for an unaffiliated reader to reproduce all results exactly without access to the matching samples. Obtain the author's decision and any necessary data permissions; provide a documented, lawful mechanism for access to the exact samples (or explain the restriction). Original source links and required SHA-256 values are in the frozen protocol and README.
 
-GitHub: https://github.com/dgaliatsatos2010/CyberReliability exists. The author confirmed rights and MIT licensing for original code on 2026-12-10. LICENSE, CITATION.cff and .zenodo.json accompany the prepared version 1.0.0. The license does not relicense third-party data or materials. Use tag v1.0.0 after the release is finalized.
-Zenodo: enable integration before publishing the versioned GitHub release, then archive the final approved software release and use the actual version DOI in the manuscript. Do not archive third-party data or private files without permissions. No DOI has been minted.
+GitHub: https://github.com/dgaliatsatos2010/CyberReliability exists. The author confirmed rights and MIT licensing for original code on 2026-12-10. LICENSE, CITATION.cff and .zenodo.json accompany the prepared version 1.0.0. The license does not relicense third-party data or materials. GitHub release v1.0.0 has been published.
+Zenodo: integration is enabled and displays https://doi.org/10.5281/zenodo.25069085. Confirm the DOI of the archived v1.0.0 record before citing that version in the manuscript. Do not archive third-party data or private files without permissions.
 Review all aggregate CSVs for privacy and dataset terms before publication.
 
 ## Verification
