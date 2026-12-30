@@ -1,0 +1,2 @@
+contrast,estimate,lower,upper,min_capture,max_capture,n_captures,n_ordered_bootstrap_samples,loo_min,loo_max
+support_minus_confidence,0.052552419437089624,-0.10099634822414998,0.19358788277400565,-0.2693091839832025,0.2908084836418314,6,46656,0.004901206596141272,0.11692474012114804
