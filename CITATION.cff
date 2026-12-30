@@ -9,10 +9,11 @@ authors:
     orcid: "https://orcid.org/0009-0005-5232-1425"
 version: "1.1.0"
 date-released: "2026-12-30"
+doi: "10.5281/zenodo.25811668"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25069084"
-    description: "Zenodo concept DOI (all versions); cite the specific version DOI when available."
+    description: "Zenodo concept DOI (all versions); the version-specific DOI is given above."
 license: MIT
 repository-code: "https://github.com/dgaliatsatos2010/CyberReliability"
 url: "https://github.com/dgaliatsatos2010/CyberReliability"
