@@ -1,0 +1,25 @@
+{
+  "chunk_size": 200000,
+  "limitation": "Original full BoT-IoT ZIP unreadable at expansion; position replay does not verify original raw rows or regenerate their feature values.",
+  "original_numpy_version": "2.3.5",
+  "original_pandas_version": "2.2.3",
+  "position_indexing": "zero-based data-row positions, excluding CSV header",
+  "position_serialization": "ascending random-priority order; one ASCII decimal position followed by LF per line",
+  "position_sha256": "ef778e2f065cfe31a2514ed50fa15e12c85c72932ada7fdcb883823e3a35a190",
+  "raw_source_match_verified": false,
+  "retained_pilot_BoT_class_counts_verified": {
+    "0": 102,
+    "1": 29898
+  },
+  "retained_pilot_csv_gz_sha256": "85bd734f869bb5577543445f5832e344dc35c9ac9e64ebfba3dc052dd9914a3f",
+  "sample_size": 30000,
+  "sampling_algorithm": "NumPy default_rng (PCG64) uniform random priorities; retain globally smallest priorities using pandas nsmallest in source CSV row order",
+  "seed": 19,
+  "source_class_counts_recorded": {
+    "0": 135037,
+    "1": 37628460
+  },
+  "source_member": "befb58edf3428167_MOHANAD_A4706/data/NF-BoT-IoT-v2.csv",
+  "source_row_count_recorded": 37763497,
+  "unique_positions": 30000
+}

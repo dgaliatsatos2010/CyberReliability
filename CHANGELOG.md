@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.0] — 2026-12-31
+
+- Added reviewer2_revision with public aggregate replay, capture composition and exceptional capture results, baseline configuration comparison, cost formula replay, BoT-IoT deterministic position reconstruction and SHA-256 manifest.
+- Documented width-penalty selection, raw packet-count log1p thresholds and limitations of source-file reproduction.
+- No refitting, raw-input redistribution, frozen evaluator changes, or changes to historical results/tags.
+
 ## [1.1.0] — 2026-12-30
 
 Reviewer-requested reproducibility update for the revised CyberReliability manuscript.
